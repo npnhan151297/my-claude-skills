@@ -22,4 +22,4 @@ Logo công cụ ngoài Google: `canva-icon`, `canva-wordmark`, `padlet`, `waygro
 
 ## Đường dẫn công khai
 
-Slides tải logo qua `logo_base_url` trong `.claude/skills/gfe-slide-director/config.json` (GitHub raw của repo công khai này). Khi gộp nhánh vào `main`, đổi `logo_base_url` sang `.../my-claude-skills/main/assets/gfe/logos`. Logo đã chèn vào Bản gốc thì nằm luôn trong file, không phụ thuộc đường dẫn này.
+Slides tải logo qua `logo_base_url` trong `.claude/skills/gfe-slide-director/config.json` (GitHub raw của nhánh `main` trong repo công khai này). Logo đã chèn vào Bản gốc thì nằm luôn trong file, không phụ thuộc đường dẫn này.
